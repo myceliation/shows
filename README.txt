@@ -50,3 +50,8 @@ FOLDERS
 GitHub pauses scheduled Actions in a repo with no commits for 60 days. The
 Action commits the archive whenever listings change, so that only happens if
 coolshows goes quiet that long; turn it back on from the Actions tab.
+
+LICENSE
+  The code and the cleaned archive are released under the Viral Public License
+  (VPL); see LICENSE. Show listings are facts gathered from coolshows.life and
+  the venue calendars named above.
