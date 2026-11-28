@@ -1,5 +1,5 @@
 {
-"generated": "2026-11-28T12:30-05:00",
+"generated": "2026-11-28T18:44-05:00",
 "scraped": "2026-11-28",
 "sources": [
 {
@@ -7,7 +7,7 @@
 "name": "coolshows.life",
 "home": "https://coolshows.life/",
 "ok": true,
-"checked": "2026-11-28T12:30-05:00",
+"checked": "2026-11-28T18:44-05:00",
 "count": 3564,
 "upcoming": 54
 },
@@ -16,7 +16,7 @@
 "name": "ABC No Rio",
 "home": "https://www.abcnorio.org/events/",
 "ok": true,
-"checked": "2026-11-28T12:30-05:00",
+"checked": "2026-11-28T18:44-05:00",
 "count": 1,
 "upcoming": 1
 },
@@ -25,7 +25,7 @@
 "name": "The Broadway",
 "home": "https://www.thebroadway.nyc/",
 "ok": true,
-"checked": "2026-11-28T12:30-05:00",
+"checked": "2026-11-28T18:44-05:00",
 "count": 46,
 "upcoming": 16
 },
@@ -34,7 +34,7 @@
 "name": "Mama Tried",
 "home": "https://mamatriedbk.com/",
 "ok": true,
-"checked": "2026-11-28T12:30-05:00",
+"checked": "2026-11-28T18:44-05:00",
 "count": 35,
 "upcoming": 5
 },
@@ -43,16 +43,16 @@
 "name": "Property Is Theft",
 "home": "https://www.propertyistheft.org/",
 "ok": true,
-"checked": "2026-11-28T12:30-05:00",
-"count": 48,
-"upcoming": 18
+"checked": "2026-11-28T18:44-05:00",
+"count": 49,
+"upcoming": 19
 },
 {
 "id": "khyber-pass",
 "name": "Khyber Pass",
 "home": "https://www.khyberpasspub.com/",
 "ok": true,
-"checked": "2026-11-28T12:30-05:00",
+"checked": "2026-11-28T18:44-05:00",
 "count": 33,
 "upcoming": 3
 },
@@ -61,7 +61,7 @@
 "name": "Prototype 237",
 "home": "https://www.prototype237.com/",
 "ok": true,
-"checked": "2026-11-28T12:30-05:00",
+"checked": "2026-11-28T18:44-05:00",
 "count": 17,
 "upcoming": 0
 }
@@ -123121,7 +123121,7 @@
 "notes": "",
 "status": null,
 "kind": "show",
-"flier": "",
+"flier": "https://images.squarespace-cdn.com/content/v1/6425e5aec0f3ab77eef28664/1795887715535-IR6GT6N7FD0V5LXVA48I/circlealeph.jpg",
 "link": "",
 "url": "https://www.propertyistheft.org/events/circle-aleph-launch-party",
 "vkey": "NY|nyc|property is theft pit",
@@ -124038,6 +124038,36 @@
 "flier": "",
 "link": "",
 "url": "https://www.propertyistheft.org/events/8mruewphpwxs4os6ddjgnzpgoes7yq",
+"vkey": "NY|nyc|property is theft pit",
+"venue": "Property Is Theft (P.I.T.)"
+},
+{
+"id": "v6d3da84c8f",
+"src": "pit",
+"date": "2026-12-18",
+"start": 1080,
+"title": "Opening Party: Unbreakable Human Thread",
+"bands": [
+"Opening Party: Unbreakable Human Thread"
+],
+"venueRaw": "Property Is Theft (P.I.T.)",
+"city": "Brooklyn",
+"state": "NY",
+"address": null,
+"loc": null,
+"locNote": null,
+"time": "",
+"door": "",
+"price": null,
+"priceKind": "unknown",
+"notaflof": false,
+"age": "unknown",
+"notes": "",
+"status": null,
+"kind": "show",
+"flier": "",
+"link": "",
+"url": "https://www.propertyistheft.org/events/tvbzalmrk29bijln3mjolcv3hc00nt",
 "vkey": "NY|nyc|property is theft pit",
 "venue": "Property Is Theft (P.I.T.)"
 },
