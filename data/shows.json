@@ -1,22 +1,22 @@
 {
-"generated": "2026-11-28T18:44-05:00",
-"scraped": "2026-11-28",
+"generated": "2026-11-29T12:46-05:00",
+"scraped": "2026-11-29",
 "sources": [
 {
 "id": "coolshows",
 "name": "coolshows.life",
 "home": "https://coolshows.life/",
 "ok": true,
-"checked": "2026-11-28T18:44-05:00",
+"checked": "2026-11-29T12:46-05:00",
 "count": 3564,
-"upcoming": 54
+"upcoming": 51
 },
 {
 "id": "abcnorio",
 "name": "ABC No Rio",
 "home": "https://www.abcnorio.org/events/",
 "ok": true,
-"checked": "2026-11-28T18:44-05:00",
+"checked": "2026-11-29T12:46-05:00",
 "count": 1,
 "upcoming": 1
 },
@@ -25,34 +25,34 @@
 "name": "The Broadway",
 "home": "https://www.thebroadway.nyc/",
 "ok": true,
-"checked": "2026-11-28T18:44-05:00",
-"count": 46,
-"upcoming": 16
+"checked": "2026-11-29T12:46-05:00",
+"count": 45,
+"upcoming": 15
 },
 {
 "id": "mama-tried",
 "name": "Mama Tried",
 "home": "https://mamatriedbk.com/",
 "ok": true,
-"checked": "2026-11-28T18:44-05:00",
-"count": 35,
-"upcoming": 5
+"checked": "2026-11-29T12:46-05:00",
+"count": 34,
+"upcoming": 4
 },
 {
 "id": "pit",
 "name": "Property Is Theft",
 "home": "https://www.propertyistheft.org/",
 "ok": true,
-"checked": "2026-11-28T18:44-05:00",
-"count": 49,
-"upcoming": 19
+"checked": "2026-11-29T12:46-05:00",
+"count": 48,
+"upcoming": 18
 },
 {
 "id": "khyber-pass",
 "name": "Khyber Pass",
 "home": "https://www.khyberpasspub.com/",
 "ok": true,
-"checked": "2026-11-28T18:44-05:00",
+"checked": "2026-11-29T12:46-05:00",
 "count": 33,
 "upcoming": 3
 },
@@ -61,7 +61,7 @@
 "name": "Prototype 237",
 "home": "https://www.prototype237.com/",
 "ok": true,
-"checked": "2026-11-28T18:44-05:00",
+"checked": "2026-11-29T12:46-05:00",
 "count": 17,
 "upcoming": 0
 }
@@ -112747,12 +112747,6 @@
 "link": "",
 "url": "https://coolshows.life/",
 "vkey": "NY|nyc|property is theft pit",
-"also": [
-{
-"src": "pit",
-"url": "https://www.propertyistheft.org/events/ydiopbybovn1n1wx5tsqj1tkegmthf"
-}
-],
 "venue": "Property Is Theft (P.I.T.)"
 },
 {
@@ -114365,12 +114359,6 @@
 "link": "",
 "url": "https://coolshows.life/",
 "vkey": "NY|nyc|broadway",
-"also": [
-{
-"src": "the-broadway",
-"url": "https://www.thebroadway.nyc/showcalendar/lab-rat-w-drogato-fanboys-badge-kasso"
-}
-],
 "venue": "The Broadway"
 },
 {
