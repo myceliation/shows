@@ -17849,5 +17849,86 @@
 "Silver Stream",
 ""
 ]
+],
+"nom5:Substance Skate park, Brooklyn, New York": [],
+"pho:Substance Skate park Brooklyn": [
+[
+40.7091662,
+-73.9353917,
+"Substance Skatepark",
+"Scholes Street"
+],
+[
+40.6409971,
+-74.0306537,
+"Millennium Skate Park",
+"Owls Head Park Greenway"
+],
+[
+40.6725321,
+-73.9857632,
+"Washington Skate Park",
+"5th Street"
+],
+[
+40.6257708,
+-73.9005889,
+"Canarsie Skate Park",
+"Seaview Avenue"
+],
+[
+40.5888413,
+-73.9198205,
+"Seba Playground Skate Park",
+"Gerritsen Avenue"
+]
+],
+"nom5:Sisters Living Room, Philadelphia, Pennsylvania": [],
+"pho:Sisters Living Room Philadelphia": [
+[
+39.953749,
+-75.195791,
+"The Living Room Lounge",
+"Sansom Street"
+],
+[
+38.8458062,
+-77.305508,
+"Sisters: The Living Room Cafe",
+"University Drive"
+],
+[
+33.7544842,
+-84.3723521,
+"Sister Louisa's Church of the Living Room & Ping Pong Emporium",
+"Edgewood Avenue Southeast"
+]
+],
+"nom5:The Bowery Palace, Brooklyn, New York": [],
+"pho:The Bowery Palace Brooklyn": [
+[
+40.6350582,
+-73.9782321,
+"The Palace",
+"McDonald Avenue"
+],
+[
+40.6350178,
+-73.9782426,
+"The Palace",
+"McDonald Avenue"
+],
+[
+40.7254611,
+-73.944628,
+"The Palace",
+"Nassau Avenue"
+],
+[
+-25.7633772,
+28.2375146,
+"The Ink Palace",
+"Jan Shoba Street"
+]
 ]
 }
