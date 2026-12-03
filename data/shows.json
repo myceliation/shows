@@ -1,40 +1,40 @@
 {
-"generated": "2026-12-02T01:52-05:00",
-"scraped": "2026-12-02",
+"generated": "2026-12-03T06:31-05:00",
+"scraped": "2026-12-03",
 "sources": [
 {
 "id": "coolshows",
 "name": "coolshows.life",
 "home": "https://coolshows.life/",
 "ok": true,
-"checked": "2026-12-02T01:52-05:00",
+"checked": "2026-12-03T06:31-05:00",
 "count": 3577,
-"upcoming": 59
+"upcoming": 57
 },
 {
 "id": "abcnorio",
 "name": "ABC No Rio",
 "home": "https://www.abcnorio.org/events/",
 "ok": true,
-"checked": "2026-12-02T01:52-05:00",
-"count": 1,
-"upcoming": 1
+"checked": "2026-12-03T06:31-05:00",
+"count": 4,
+"upcoming": 4
 },
 {
 "id": "the-broadway",
 "name": "The Broadway",
 "home": "https://www.thebroadway.nyc/",
 "ok": true,
-"checked": "2026-12-02T01:52-05:00",
+"checked": "2026-12-03T06:31-05:00",
 "count": 47,
-"upcoming": 16
+"upcoming": 17
 },
 {
 "id": "mama-tried",
 "name": "Mama Tried",
 "home": "https://mamatriedbk.com/",
 "ok": true,
-"checked": "2026-12-02T01:52-05:00",
+"checked": "2026-12-03T06:31-05:00",
 "count": 34,
 "upcoming": 4
 },
@@ -43,16 +43,16 @@
 "name": "Property Is Theft",
 "home": "https://www.propertyistheft.org/",
 "ok": true,
-"checked": "2026-12-02T01:52-05:00",
-"count": 47,
-"upcoming": 17
+"checked": "2026-12-03T06:31-05:00",
+"count": 46,
+"upcoming": 16
 },
 {
 "id": "khyber-pass",
 "name": "Khyber Pass",
 "home": "https://www.khyberpasspub.com/",
 "ok": true,
-"checked": "2026-12-02T01:52-05:00",
+"checked": "2026-12-03T06:31-05:00",
 "count": 33,
 "upcoming": 3
 },
@@ -61,7 +61,7 @@
 "name": "Prototype 237",
 "home": "https://www.prototype237.com/",
 "ok": true,
-"checked": "2026-12-02T01:52-05:00",
+"checked": "2026-12-03T06:31-05:00",
 "count": 17,
 "upcoming": 0
 }
@@ -114524,12 +114524,6 @@
 "link": "",
 "url": "https://coolshows.life/",
 "vkey": "NY|nyc|broadway",
-"also": [
-{
-"src": "the-broadway",
-"url": "https://www.thebroadway.nyc/showcalendar/thisholy-rodeo-heavy-feather-and-the-magic-word-reanimators-proofreader"
-}
-],
 "venue": "The Broadway"
 },
 {
@@ -123706,6 +123700,37 @@
 "venue": "Hammonton DAV"
 },
 {
+"id": "vb62c7be5fd",
+"src": "abcnorio",
+"date": "2026-12-12",
+"start": 1110,
+"title": "Punk Show @ PIT 12/12",
+"bands": [
+"Punk Show @ PIT 12",
+"12"
+],
+"venueRaw": "",
+"city": "New York City",
+"state": "NY",
+"address": null,
+"loc": "none",
+"locNote": null,
+"time": "",
+"door": "",
+"price": 10.0,
+"priceKind": "paid",
+"notaflof": false,
+"age": "all ages",
+"notes": "Join us at @the_p.i.t._ 12/12 for a night of punk rock and community @scamtheband.nyc @redsismean @vistarhymes @cheapdeath.bk Saturday 12/12 Property Is Theft 411 S 5th St in Brooklyn 6:30pm doors All ages Wheelchair accessible $10-$20 sliding scale benefitting the…",
+"status": null,
+"kind": "show",
+"flier": "https://i0.wp.com/www.abcnorio.org/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-9.40.49-AM.png?fit=1610%2C2022&ssl=1",
+"link": "",
+"url": "https://www.abcnorio.org/events/punk-show-pit-12-12/",
+"vkey": "NY|nyc|~none",
+"venue": "Venue not listed"
+},
+{
 "id": "s09c1710530",
 "src": "coolshows",
 "date": "2026-12-12",
@@ -124919,6 +124944,36 @@
 "venue": "The Broadway"
 },
 {
+"id": "v9c7f334564",
+"src": "the-broadway",
+"date": "2026-12-21",
+"start": 1140,
+"title": "STP Presents: Fourfive",
+"bands": [
+"Fourfive"
+],
+"venueRaw": "The Broadway",
+"city": "Brooklyn",
+"state": "NY",
+"address": null,
+"loc": null,
+"locNote": null,
+"time": "",
+"door": "",
+"price": null,
+"priceKind": "unknown",
+"notaflof": false,
+"age": "unknown",
+"notes": "",
+"status": null,
+"kind": "show",
+"flier": "https://images.squarespace-cdn.com/content/v1/62bb73eaae40d4671600d300/1796245661295-MP8Q2PN0FQ4H2ABQ9OJN/STP_Brooklyn-2+%281%29.PNG",
+"link": "",
+"url": "https://www.thebroadway.nyc/showcalendar/stp-presents-fourfive",
+"vkey": "NY|nyc|broadway",
+"venue": "The Broadway"
+},
+{
 "id": "v48eb3118c3",
 "src": "mama-tried",
 "date": "2026-12-26",
@@ -125133,6 +125188,36 @@
 "venue": "Khyber Pass"
 },
 {
+"id": "vd9f87a0ab0",
+"src": "abcnorio",
+"date": "2027-01-15",
+"start": 1080,
+"title": "Save the Date – Sonic Dissent Book Launch!",
+"bands": [
+"Save the Date – Sonic Dissent Book Launch!"
+],
+"venueRaw": "The Clemente",
+"city": "New York City",
+"state": "NY",
+"address": "107 Suffolk Street, New York City, NY",
+"loc": null,
+"locNote": null,
+"time": "",
+"door": "",
+"price": null,
+"priceKind": "unknown",
+"notaflof": false,
+"age": "unknown",
+"notes": "Freddy Alva's book about ABC No Rio's Punk & Hardcore matinees is releasing soon. This is the date for the much anticipated launch. More to come. Save the date. Pre-order your copy here.",
+"status": null,
+"kind": "other",
+"flier": "https://i0.wp.com/www.abcnorio.org/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-9.53.11-AM.png?fit=1414%2C1596&ssl=1",
+"link": "",
+"url": "https://www.abcnorio.org/events/save-the-date-sonic-dissent-book-launch/",
+"vkey": "NY|nyc|clemente",
+"venue": "The Clemente"
+},
+{
 "id": "v5180bffc99",
 "src": "the-broadway",
 "date": "2027-01-20",
@@ -125166,6 +125251,36 @@
 "venue": "The Broadway"
 },
 {
+"id": "v510ba95b82",
+"src": "abcnorio",
+"date": "2027-01-23",
+"start": 1110,
+"title": "Save the Date – ABC No Rio New Zine Launch",
+"bands": [
+"Save the Date – ABC No Rio New Zine Launch"
+],
+"venueRaw": "P.I.T (Property is Theft)",
+"city": "Brooklyn",
+"state": "NY",
+"address": "411 South 5th St, Brooklyn, NY",
+"loc": null,
+"locNote": null,
+"time": "",
+"door": "",
+"price": null,
+"priceKind": "unknown",
+"notaflof": false,
+"age": "unknown",
+"notes": "More details to come, but the ABC No Rio Zine Librarians got something cooking. Save the date!",
+"status": null,
+"kind": "show",
+"flier": "https://i0.wp.com/www.abcnorio.org/wp-content/uploads/2025/11/Screenshot-2025-11-18-at-8.59.07-AM.png?fit=1026%2C808&ssl=1",
+"link": "",
+"url": "https://www.abcnorio.org/events/save-the-date-abc-no-rio-new-zine-launch/",
+"vkey": "NY|nyc|property is theft pit",
+"venue": "Property Is Theft (P.I.T.)"
+},
+{
 "id": "vcf98138627",
 "src": "the-broadway",
 "date": "2027-02-05",
@@ -125192,7 +125307,7 @@
 "notes": "",
 "status": null,
 "kind": "show",
-"flier": "https://images.squarespace-cdn.com/content/v1/62bb73eaae40d4671600d300/1796162297258-DMFGVJLYWXY2MH01N7BP/STP_Brooklyn-2.PNG",
+"flier": "https://images.squarespace-cdn.com/content/v1/62bb73eaae40d4671600d300/1f236c1c-818c-405d-9c88-246859bec088/Dosser-AlbumReleaseShow-NewYork-Feb5-2027-Flyer+%281%29.png",
 "link": "",
 "url": "https://www.thebroadway.nyc/showcalendar/dosser-love-cry-pleasure-dome-new-vision",
 "vkey": "NY|nyc|broadway",
@@ -130022,6 +130137,19 @@
 "precision": "venue"
 },
 {
+"key": "NY|nyc|clemente",
+"name": "The Clemente",
+"city": "New York City",
+"state": "NY",
+"hidden": false,
+"private": false,
+"address": "107 Suffolk Street, New York City, NY",
+"aliases": [],
+"lat": 40.719229265611,
+"lng": -73.986046330007,
+"precision": "address"
+},
+{
 "key": "NY|nyc|cobra club",
 "name": "Cobra Club",
 "city": "Brooklyn",
@@ -131159,6 +131287,7 @@
 "411 S 5th St",
 "411 South 5th Street",
 "P.I.T",
+"P.I.T (Property is Theft)",
 "P.I.T.",
 "PIT",
 "Property is Theft",
@@ -131959,6 +132088,7 @@
 "private": false,
 "address": null,
 "aliases": [
+"",
 "-",
 "N/A"
 ],
