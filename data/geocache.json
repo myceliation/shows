@@ -17935,5 +17935,44 @@
 40.719229265611,
 -73.986046330007,
 "107 SUFFOLK ST, NEW YORK, NY, 10002"
+],
+"cen:44 Watchung Ave, Montclair, NJ": [
+40.833166603544,
+-74.211772283697,
+"44 WATCHUNG AVE, MONTCLAIR, NJ, 07043"
+],
+"nom5:Upper Darby American Legion, Philadelphia, Pennsylvania": [],
+"pho:Upper Darby American Legion Philadelphia": [],
+"nom5:Bowery Ballroom, Manhattan, New York": [
+[
+40.7204449,
+-73.993334,
+"Bowery Ballroom",
+"Bowery Ballroom, 6, Delancey Street, Manhattan Community Board 3, Manhattan, New York County, New York, 10002, United States"
+]
+],
+"pho:Bowery Ballroom Manhattan": [
+[
+40.7204449,
+-73.993334,
+"Bowery Ballroom",
+"Delancey Street"
+]
+],
+"nom5:Baby's All Right, Brooklyn, New York": [
+[
+40.7099599,
+-73.9634234,
+"Baby's All Right",
+"Baby's All Right, 146, Broadway, Williamsburg, Brooklyn, Kings County, New York, 11211, United States"
+]
+],
+"pho:Baby's All Right Brooklyn": [
+[
+40.7099599,
+-73.9634234,
+"Baby's All Right",
+"Broadway"
+]
 ]
 }
