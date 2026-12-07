@@ -1,22 +1,22 @@
 {
-"generated": "2026-12-06T12:51-05:00",
-"scraped": "2026-12-06",
+"generated": "2026-12-07T17:49-05:00",
+"scraped": "2026-12-07",
 "sources": [
 {
 "id": "coolshows",
 "name": "coolshows.life",
 "home": "https://coolshows.life/",
 "ok": true,
-"checked": "2026-12-06T12:51-05:00",
+"checked": "2026-12-07T17:49-05:00",
 "count": 3597,
-"upcoming": 58
+"upcoming": 56
 },
 {
 "id": "abcnorio",
 "name": "ABC No Rio",
 "home": "https://www.abcnorio.org/events/",
 "ok": true,
-"checked": "2026-12-06T12:51-05:00",
+"checked": "2026-12-07T17:49-05:00",
 "count": 4,
 "upcoming": 4
 },
@@ -25,7 +25,7 @@
 "name": "The Broadway",
 "home": "https://www.thebroadway.nyc/",
 "ok": true,
-"checked": "2026-12-06T12:51-05:00",
+"checked": "2026-12-07T17:49-05:00",
 "count": 45,
 "upcoming": 15
 },
@@ -34,7 +34,7 @@
 "name": "Mama Tried",
 "home": "https://mamatriedbk.com/",
 "ok": true,
-"checked": "2026-12-06T12:51-05:00",
+"checked": "2026-12-07T17:49-05:00",
 "count": 34,
 "upcoming": 4
 },
@@ -43,7 +43,7 @@
 "name": "Property Is Theft",
 "home": "https://www.propertyistheft.org/",
 "ok": true,
-"checked": "2026-12-06T12:51-05:00",
+"checked": "2026-12-07T17:49-05:00",
 "count": 43,
 "upcoming": 13
 },
@@ -52,16 +52,16 @@
 "name": "Khyber Pass",
 "home": "https://www.khyberpasspub.com/",
 "ok": true,
-"checked": "2026-12-06T12:51-05:00",
-"count": 31,
-"upcoming": 1
+"checked": "2026-12-07T17:49-05:00",
+"count": 32,
+"upcoming": 2
 },
 {
 "id": "prototype-237",
 "name": "Prototype 237",
 "home": "https://www.prototype237.com/",
 "ok": true,
-"checked": "2026-12-06T12:51-05:00",
+"checked": "2026-12-07T17:49-05:00",
 "count": 17,
 "upcoming": 0
 }
@@ -124400,6 +124400,38 @@
 "venue": "Cinco"
 },
 {
+"id": "vc7f9fdbe21",
+"src": "the-broadway",
+"date": "2026-12-13",
+"start": 1140,
+"title": "Paul Hazan w/ Michel Noir + Postmark",
+"bands": [
+"Paul Hazan",
+"Michel Noir",
+"Postmark"
+],
+"venueRaw": "The Broadway",
+"city": "Brooklyn",
+"state": "NY",
+"address": null,
+"loc": null,
+"locNote": null,
+"time": "",
+"door": "",
+"price": null,
+"priceKind": "unknown",
+"notaflof": false,
+"age": "unknown",
+"notes": "",
+"status": null,
+"kind": "show",
+"flier": "https://images.squarespace-cdn.com/content/v1/62bb73eaae40d4671600d300/1796662559167-DBCT3VSHOCNER1CZ8817/Affiche+re%CC%81tro+de+concert+a%CC%80+New+York.png",
+"link": "",
+"url": "https://www.thebroadway.nyc/showcalendar/paul-hazan-w-michel-noir-postmark",
+"vkey": "NY|nyc|broadway",
+"venue": "The Broadway"
+},
+{
 "id": "v328305ac65",
 "src": "mama-tried",
 "date": "2026-12-14",
@@ -124689,6 +124721,36 @@
 "url": "https://coolshows.life/",
 "vkey": "NY|nyc|trans pecos",
 "venue": "Trans-Pecos"
+},
+{
+"id": "v46dff9fa00",
+"src": "khyber-pass",
+"date": "2026-12-16",
+"start": 1200,
+"title": "ARAB X DESI VINYL DANCE NIGHT",
+"bands": [
+"ARAB X DESI VINYL DANCE NIGHT"
+],
+"venueRaw": "Khyber Pass",
+"city": "Philadelphia",
+"state": "PA",
+"address": "54 South 2nd Street Philadelphia, PA, 19106",
+"loc": null,
+"locNote": null,
+"time": "",
+"door": "",
+"price": null,
+"priceKind": "unknown",
+"notaflof": false,
+"age": "unknown",
+"notes": "",
+"status": null,
+"kind": "show",
+"flier": "https://images.squarespace-cdn.com/content/v1/6370248d307a85180df58cc2/1796616678629-0FUL0KW6PDSUPVCRYPYJ/Screenshot+2026-12-06+230641.png",
+"link": "",
+"url": "https://www.khyberpasspub.com/events/arab-x-desi-vinyl-dance-night",
+"vkey": "PA|philadelphia|khyber pass",
+"venue": "Khyber Pass"
 },
 {
 "id": "s48b5efe4a0",
