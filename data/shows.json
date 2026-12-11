@@ -1,22 +1,22 @@
 {
-"generated": "2026-12-10T21:35-05:00",
-"scraped": "2026-12-10",
+"generated": "2026-12-11T10:43-05:00",
+"scraped": "2026-12-11",
 "sources": [
 {
 "id": "coolshows",
 "name": "coolshows.life",
 "home": "https://coolshows.life/",
 "ok": true,
-"checked": "2026-12-10T21:35-05:00",
+"checked": "2026-12-11T10:43-05:00",
 "count": 3614,
-"upcoming": 71
+"upcoming": 69
 },
 {
 "id": "abcnorio",
 "name": "ABC No Rio",
 "home": "https://www.abcnorio.org/events/",
 "ok": true,
-"checked": "2026-12-10T21:35-05:00",
+"checked": "2026-12-11T10:43-05:00",
 "count": 4,
 "upcoming": 4
 },
@@ -25,16 +25,16 @@
 "name": "The Broadway",
 "home": "https://www.thebroadway.nyc/",
 "ok": true,
-"checked": "2026-12-10T21:35-05:00",
-"count": 42,
-"upcoming": 12
+"checked": "2026-12-11T10:43-05:00",
+"count": 41,
+"upcoming": 11
 },
 {
 "id": "mama-tried",
 "name": "Mama Tried",
 "home": "https://mamatriedbk.com/",
 "ok": true,
-"checked": "2026-12-10T21:35-05:00",
+"checked": "2026-12-11T10:43-05:00",
 "count": 34,
 "upcoming": 4
 },
@@ -43,16 +43,16 @@
 "name": "Property Is Theft",
 "home": "https://www.propertyistheft.org/",
 "ok": true,
-"checked": "2026-12-10T21:35-05:00",
+"checked": "2026-12-11T10:43-05:00",
 "count": 40,
-"upcoming": 11
+"upcoming": 10
 },
 {
 "id": "khyber-pass",
 "name": "Khyber Pass",
 "home": "https://www.khyberpasspub.com/",
 "ok": true,
-"checked": "2026-12-10T21:35-05:00",
+"checked": "2026-12-11T10:43-05:00",
 "count": 32,
 "upcoming": 2
 },
@@ -61,7 +61,7 @@
 "name": "Prototype 237",
 "home": "https://www.prototype237.com/",
 "ok": true,
-"checked": "2026-12-10T21:35-05:00",
+"checked": "2026-12-11T10:43-05:00",
 "count": 17,
 "upcoming": 0
 }
