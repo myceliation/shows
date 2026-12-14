@@ -1,40 +1,40 @@
 {
-"generated": "2026-12-12T20:08-05:00",
-"scraped": "2026-12-12",
+"generated": "2026-12-13T19:51-05:00",
+"scraped": "2026-12-13",
 "sources": [
 {
 "id": "coolshows",
 "name": "coolshows.life",
 "home": "https://coolshows.life/",
 "ok": true,
-"checked": "2026-12-12T20:08-05:00",
+"checked": "2026-12-13T19:51-05:00",
 "count": 3612,
-"upcoming": 59
+"upcoming": 47
 },
 {
 "id": "abcnorio",
 "name": "ABC No Rio",
 "home": "https://www.abcnorio.org/events/",
 "ok": true,
-"checked": "2026-12-12T20:08-05:00",
-"count": 4,
-"upcoming": 4
+"checked": "2026-12-13T19:51-05:00",
+"count": 3,
+"upcoming": 3
 },
 {
 "id": "the-broadway",
 "name": "The Broadway",
 "home": "https://www.thebroadway.nyc/",
 "ok": true,
-"checked": "2026-12-12T20:08-05:00",
-"count": 40,
-"upcoming": 10
+"checked": "2026-12-13T19:51-05:00",
+"count": 38,
+"upcoming": 8
 },
 {
 "id": "mama-tried",
 "name": "Mama Tried",
 "home": "https://mamatriedbk.com/",
 "ok": true,
-"checked": "2026-12-12T20:08-05:00",
+"checked": "2026-12-13T19:51-05:00",
 "count": 34,
 "upcoming": 4
 },
@@ -43,16 +43,16 @@
 "name": "Property Is Theft",
 "home": "https://www.propertyistheft.org/",
 "ok": true,
-"checked": "2026-12-12T20:08-05:00",
-"count": 38,
-"upcoming": 9
+"checked": "2026-12-13T19:51-05:00",
+"count": 37,
+"upcoming": 7
 },
 {
 "id": "khyber-pass",
 "name": "Khyber Pass",
 "home": "https://www.khyberpasspub.com/",
 "ok": true,
-"checked": "2026-12-12T20:08-05:00",
+"checked": "2026-12-13T19:51-05:00",
 "count": 32,
 "upcoming": 2
 },
@@ -61,7 +61,7 @@
 "name": "Prototype 237",
 "home": "https://www.prototype237.com/",
 "ok": true,
-"checked": "2026-12-12T20:08-05:00",
+"checked": "2026-12-13T19:51-05:00",
 "count": 17,
 "upcoming": 0
 }
@@ -123870,11 +123870,11 @@
 "Punk Show @ PIT 12",
 "12"
 ],
-"venueRaw": "",
+"venueRaw": "Venue not listed",
 "city": "New York City",
 "state": "NY",
 "address": null,
-"loc": "none",
+"loc": null,
 "locNote": null,
 "time": "",
 "door": "",
@@ -123888,7 +123888,7 @@
 "flier": "https://i0.wp.com/www.abcnorio.org/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-9.40.49-AM.png?fit=1610%2C2022&ssl=1",
 "link": "",
 "url": "https://www.abcnorio.org/events/punk-show-pit-12-12/",
-"vkey": "NY|nyc|~none",
+"vkey": "NY|nyc|venue not listed",
 "venue": "Venue not listed"
 },
 {
@@ -126289,9 +126289,9 @@
 "src": "the-broadway",
 "date": "2027-01-20",
 "start": 1140,
-"title": "QIRL, Eevie Echoes & the Locations, North by North + Baby Got Backtalk",
+"title": "Charity Run, Eevie Echoes & the Locations, North by North + Baby Got Backtalk",
 "bands": [
-"QIRL",
+"Charity Run",
 "Eevie Echoes & the Locations",
 "North by North",
 "Baby Got Backtalk"
@@ -126311,7 +126311,7 @@
 "notes": "",
 "status": null,
 "kind": "show",
-"flier": "https://images.squarespace-cdn.com/content/v1/62bb73eaae40d4671600d300/6b595401-fc09-42ea-bb86-ce607275e993/2027-01-20+NORTH+BY+NORTH.jpg",
+"flier": "https://images.squarespace-cdn.com/content/v1/62bb73eaae40d4671600d300/e5a4e69a-1e8a-449b-a487-47852e1be47f/2027-01-20+NORTH+BY+NORTH.jpg",
 "link": "",
 "url": "https://www.thebroadway.nyc/showcalendar/qirl-eevie-echoes-the-locations-north-by-north-baby-got-backtalk",
 "vkey": "NY|nyc|broadway",
@@ -133226,6 +133226,19 @@
 "precision": "city"
 },
 {
+"key": "NY|nyc|venue not listed",
+"name": "Venue not listed",
+"city": "New York City",
+"state": "NY",
+"hidden": false,
+"private": false,
+"address": null,
+"aliases": [],
+"lat": 40.7127281,
+"lng": -74.0060152,
+"precision": "city"
+},
+{
 "key": "NY|nyc|windjammer",
 "name": "The Windjammer",
 "city": "Ridgewood",
@@ -133365,7 +133378,6 @@
 "private": false,
 "address": null,
 "aliases": [
-"",
 "-",
 "N/A"
 ],
