@@ -18018,5 +18018,38 @@
 ]
 ],
 "nom5:Venue not listed, New York City, New York": [],
-"pho:Venue not listed New York City": []
+"pho:Venue not listed New York City": [],
+"nom5:The Bowery Palace, Manhattan, New York": [],
+"pho:The Bowery Palace Manhattan": [
+[
+40.7257417,
+-73.991767,
+"Bowery Palace",
+"Bowery"
+],
+[
+40.730341,
+-73.9871194,
+"Saint Mark's in-the-Bowery",
+"East 10th Street"
+],
+[
+40.7219999,
+-73.9937383,
+"The Bowery House",
+"Bowery"
+],
+[
+40.7258735,
+-73.9911478,
+"Renewal on the Bowery",
+"East 3rd Street"
+],
+[
+40.7260374,
+-73.9914423,
+"The Bowery Hotel",
+"Bowery"
+]
+]
 }
