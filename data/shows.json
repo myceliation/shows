@@ -1,13 +1,13 @@
 {
-"generated": "2026-12-15T23:17-05:00",
-"scraped": "2026-12-15",
+"generated": "2026-12-16T14:26-05:00",
+"scraped": "2026-12-16",
 "sources": [
 {
 "id": "coolshows",
 "name": "coolshows.life",
 "home": "https://coolshows.life/",
 "ok": true,
-"checked": "2026-12-15T23:17-05:00",
+"checked": "2026-12-16T14:26-05:00",
 "count": 3616,
 "upcoming": 41
 },
@@ -16,7 +16,7 @@
 "name": "ABC No Rio",
 "home": "https://www.abcnorio.org/events/",
 "ok": true,
-"checked": "2026-12-15T23:17-05:00",
+"checked": "2026-12-16T14:26-05:00",
 "count": 3,
 "upcoming": 3
 },
@@ -25,16 +25,16 @@
 "name": "The Broadway",
 "home": "https://www.thebroadway.nyc/",
 "ok": true,
-"checked": "2026-12-15T23:17-05:00",
-"count": 39,
-"upcoming": 9
+"checked": "2026-12-16T14:26-05:00",
+"count": 40,
+"upcoming": 10
 },
 {
 "id": "mama-tried",
 "name": "Mama Tried",
 "home": "https://mamatriedbk.com/",
 "ok": true,
-"checked": "2026-12-15T23:17-05:00",
+"checked": "2026-12-16T14:26-05:00",
 "count": 33,
 "upcoming": 3
 },
@@ -43,16 +43,16 @@
 "name": "Property Is Theft",
 "home": "https://www.propertyistheft.org/",
 "ok": true,
-"checked": "2026-12-15T23:17-05:00",
-"count": 36,
-"upcoming": 6
+"checked": "2026-12-16T14:26-05:00",
+"count": 37,
+"upcoming": 7
 },
 {
 "id": "khyber-pass",
 "name": "Khyber Pass",
 "home": "https://www.khyberpasspub.com/",
 "ok": true,
-"checked": "2026-12-15T23:17-05:00",
+"checked": "2026-12-16T14:26-05:00",
 "count": 32,
 "upcoming": 2
 },
@@ -61,7 +61,7 @@
 "name": "Prototype 237",
 "home": "https://www.prototype237.com/",
 "ok": true,
-"checked": "2026-12-15T23:17-05:00",
+"checked": "2026-12-16T14:26-05:00",
 "count": 17,
 "upcoming": 0
 }
@@ -124939,7 +124939,7 @@
 "notes": "",
 "status": null,
 "kind": "show",
-"flier": "",
+"flier": "https://images.squarespace-cdn.com/content/v1/6425e5aec0f3ab77eef28664/1797436654355-NJOHYSY36CGO9QVADSD1/Unbreakable.jpg",
 "link": "",
 "url": "https://www.propertyistheft.org/events/tvbzalmrk29bijln3mjolcv3hc00nt",
 "vkey": "NY|nyc|property is theft pit",
@@ -125735,6 +125735,36 @@
 "venue": "Mom's Living Room"
 },
 {
+"id": "v7fc244d2e1",
+"src": "pit",
+"date": "2026-12-23",
+"start": 1050,
+"title": "anti-pysch psych zine release",
+"bands": [
+"anti-pysch psych zine release"
+],
+"venueRaw": "Property Is Theft (P.I.T.)",
+"city": "Brooklyn",
+"state": "NY",
+"address": null,
+"loc": null,
+"locNote": null,
+"time": "",
+"door": "",
+"price": null,
+"priceKind": "unknown",
+"notaflof": false,
+"age": "unknown",
+"notes": "",
+"status": null,
+"kind": "show",
+"flier": "https://images.squarespace-cdn.com/content/v1/6425e5aec0f3ab77eef28664/1797437141216-OA42CQU5VXAURJB9Y1PC/anti-psych.jpg",
+"link": "",
+"url": "https://www.propertyistheft.org/events/m3l782sq2qnvcwby1qe9ba7n3j5rmy",
+"vkey": "NY|nyc|property is theft pit",
+"venue": "Property Is Theft (P.I.T.)"
+},
+{
 "id": "v48eb3118c3",
 "src": "mama-tried",
 "date": "2026-12-26",
@@ -126513,6 +126543,39 @@
 "url": "https://www.abcnorio.org/events/save-the-date-abc-no-rio-new-zine-launch/",
 "vkey": "NY|nyc|property is theft pit",
 "venue": "Property Is Theft (P.I.T.)"
+},
+{
+"id": "vf4633a9aec",
+"src": "the-broadway",
+"date": "2027-01-23",
+"start": 1200,
+"title": "Dog Dilemma w/ For Lack of a Term, Audrey Heartburn, + Suburban Dogs",
+"bands": [
+"Dog Dilemma",
+"For Lack of a Term",
+"Audrey Heartburn",
+"Suburban Dogs"
+],
+"venueRaw": "The Broadway",
+"city": "Brooklyn",
+"state": "NY",
+"address": null,
+"loc": null,
+"locNote": null,
+"time": "",
+"door": "",
+"price": null,
+"priceKind": "unknown",
+"notaflof": false,
+"age": "unknown",
+"notes": "",
+"status": null,
+"kind": "show",
+"flier": "https://images.squarespace-cdn.com/content/v1/62bb73eaae40d4671600d300/1797446183610-JJ7K7PKGYT2BJ8J61K67/3D84C362-A86A-47EA-AEA2-9C7A2916E3ED+%281%29.jpeg",
+"link": "",
+"url": "https://www.thebroadway.nyc/showcalendar/dog-dilemma-w-for-lack-of-a-term-audrey-heartburn-suburban-dogs",
+"vkey": "NY|nyc|broadway",
+"venue": "The Broadway"
 },
 {
 "id": "s452f2bd290",
