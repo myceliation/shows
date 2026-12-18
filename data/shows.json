@@ -1,22 +1,22 @@
 {
-"generated": "2026-12-17T10:47-05:00",
-"scraped": "2026-12-17",
+"generated": "2026-12-18T10:44-05:00",
+"scraped": "2026-12-18",
 "sources": [
 {
 "id": "coolshows",
 "name": "coolshows.life",
 "home": "https://coolshows.life/",
 "ok": true,
-"checked": "2026-12-17T10:47-05:00",
+"checked": "2026-12-18T10:44-05:00",
 "count": 3616,
-"upcoming": 39
+"upcoming": 38
 },
 {
 "id": "abcnorio",
 "name": "ABC No Rio",
 "home": "https://www.abcnorio.org/events/",
 "ok": true,
-"checked": "2026-12-17T10:47-05:00",
+"checked": "2026-12-18T10:44-05:00",
 "count": 3,
 "upcoming": 3
 },
@@ -25,7 +25,7 @@
 "name": "The Broadway",
 "home": "https://www.thebroadway.nyc/",
 "ok": true,
-"checked": "2026-12-17T10:47-05:00",
+"checked": "2026-12-18T10:44-05:00",
 "count": 40,
 "upcoming": 10
 },
@@ -34,7 +34,7 @@
 "name": "Mama Tried",
 "home": "https://mamatriedbk.com/",
 "ok": true,
-"checked": "2026-12-17T10:47-05:00",
+"checked": "2026-12-18T10:44-05:00",
 "count": 33,
 "upcoming": 3
 },
@@ -43,7 +43,7 @@
 "name": "Property Is Theft",
 "home": "https://www.propertyistheft.org/",
 "ok": true,
-"checked": "2026-12-17T10:47-05:00",
+"checked": "2026-12-18T10:44-05:00",
 "count": 36,
 "upcoming": 6
 },
@@ -52,7 +52,7 @@
 "name": "Khyber Pass",
 "home": "https://www.khyberpasspub.com/",
 "ok": true,
-"checked": "2026-12-17T10:47-05:00",
+"checked": "2026-12-18T10:44-05:00",
 "count": 31,
 "upcoming": 1
 },
@@ -61,7 +61,7 @@
 "name": "Prototype 237",
 "home": "https://www.prototype237.com/",
 "ok": true,
-"checked": "2026-12-17T10:47-05:00",
+"checked": "2026-12-18T10:44-05:00",
 "count": 17,
 "upcoming": 0
 }
@@ -125510,36 +125510,6 @@
 "venue": "Silver Stream"
 },
 {
-"id": "v970b34beeb",
-"src": "pit",
-"date": "2026-12-20",
-"start": 60,
-"title": "Autonomous Football League Reading Group",
-"bands": [
-"Autonomous Football League Reading Group"
-],
-"venueRaw": "Property Is Theft (P.I.T.)",
-"city": "Brooklyn",
-"state": "NY",
-"address": null,
-"loc": null,
-"locNote": null,
-"time": "",
-"door": "",
-"price": null,
-"priceKind": "unknown",
-"notaflof": false,
-"age": "unknown",
-"notes": "",
-"status": null,
-"kind": "other",
-"flier": "",
-"link": "",
-"url": "https://www.propertyistheft.org/events/1ebaousfeglnnhfl2qi7kaj9n2iyu3",
-"vkey": "NY|nyc|property is theft pit",
-"venue": "Property Is Theft (P.I.T.)"
-},
-{
 "id": "v3e27e7c4b0",
 "src": "pit",
 "date": "2026-12-20",
@@ -125603,6 +125573,36 @@
 "url": "https://coolshows.life/",
 "vkey": "NY|nyc|woodshop",
 "venue": "The Woodshop"
+},
+{
+"id": "v970b34beeb",
+"src": "pit",
+"date": "2026-12-20",
+"start": 1110,
+"title": "Autonomous Football League Reading Group",
+"bands": [
+"Autonomous Football League Reading Group"
+],
+"venueRaw": "Property Is Theft (P.I.T.)",
+"city": "Brooklyn",
+"state": "NY",
+"address": null,
+"loc": null,
+"locNote": null,
+"time": "",
+"door": "",
+"price": null,
+"priceKind": "unknown",
+"notaflof": false,
+"age": "unknown",
+"notes": "",
+"status": null,
+"kind": "other",
+"flier": "",
+"link": "",
+"url": "https://www.propertyistheft.org/events/1ebaousfeglnnhfl2qi7kaj9n2iyu3",
+"vkey": "NY|nyc|property is theft pit",
+"venue": "Property Is Theft (P.I.T.)"
 },
 {
 "id": "sda69c3623f",
