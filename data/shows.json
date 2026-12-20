@@ -1,58 +1,58 @@
 {
-"generated": "2026-12-19T09:58-05:00",
-"scraped": "2026-12-19",
+"generated": "2026-12-20T10:14-05:00",
+"scraped": "2026-12-20",
 "sources": [
 {
 "id": "coolshows",
 "name": "coolshows.life",
 "home": "https://coolshows.life/",
 "ok": true,
-"checked": "2026-12-19T09:58-05:00",
+"checked": "2026-12-20T10:14-05:00",
 "count": 3616,
-"upcoming": 33
+"upcoming": 24
 },
 {
 "id": "abcnorio",
 "name": "ABC No Rio",
 "home": "https://www.abcnorio.org/events/",
 "ok": true,
-"checked": "2026-12-19T09:58-05:00",
-"count": 3,
-"upcoming": 3
+"checked": "2026-12-20T10:14-05:00",
+"count": 2,
+"upcoming": 2
 },
 {
 "id": "the-broadway",
 "name": "The Broadway",
 "home": "https://www.thebroadway.nyc/",
 "ok": true,
-"checked": "2026-12-19T09:58-05:00",
-"count": 40,
-"upcoming": 9
+"checked": "2026-12-20T10:14-05:00",
+"count": 38,
+"upcoming": 8
 },
 {
 "id": "mama-tried",
 "name": "Mama Tried",
 "home": "https://mamatriedbk.com/",
 "ok": true,
-"checked": "2026-12-19T09:58-05:00",
-"count": 33,
-"upcoming": 3
+"checked": "2026-12-20T10:14-05:00",
+"count": 32,
+"upcoming": 2
 },
 {
 "id": "pit",
 "name": "Property Is Theft",
 "home": "https://www.propertyistheft.org/",
 "ok": true,
-"checked": "2026-12-19T09:58-05:00",
-"count": 35,
-"upcoming": 5
+"checked": "2026-12-20T10:14-05:00",
+"count": 34,
+"upcoming": 4
 },
 {
 "id": "khyber-pass",
 "name": "Khyber Pass",
 "home": "https://www.khyberpasspub.com/",
 "ok": true,
-"checked": "2026-12-19T09:58-05:00",
+"checked": "2026-12-20T10:14-05:00",
 "count": 31,
 "upcoming": 1
 },
@@ -61,7 +61,7 @@
 "name": "Prototype 237",
 "home": "https://www.prototype237.com/",
 "ok": true,
-"checked": "2026-12-19T09:58-05:00",
+"checked": "2026-12-20T10:14-05:00",
 "count": 17,
 "upcoming": 0
 }
@@ -116965,12 +116965,6 @@
 "link": "",
 "url": "https://coolshows.life/",
 "vkey": "NY|nyc|property is theft pit",
-"also": [
-{
-"src": "pit",
-"url": "https://www.propertyistheft.org/events/1ymru1k87u6obi4q9524redipyk8ig"
-}
-],
 "venue": "Property Is Theft (P.I.T.)"
 },
 {
@@ -125256,7 +125250,7 @@
 "venueRaw": "King Killer",
 "city": "Brooklyn",
 "state": "NY",
-"address": "69 2nd Avenue, Brooklyn, NY",
+"address": null,
 "loc": null,
 "locNote": null,
 "time": "7:00 PM",
@@ -125264,7 +125258,7 @@
 "price": 12.0,
 "priceKind": "paid",
 "notaflof": false,
-"age": "all ages",
+"age": "unknown",
 "notes": "",
 "status": null,
 "kind": "show",
@@ -125272,12 +125266,6 @@
 "link": "",
 "url": "https://coolshows.life/",
 "vkey": "NY|nyc|king killer",
-"also": [
-{
-"src": "abcnorio",
-"url": "https://www.abcnorio.org/events/punk-show-blu-anxxiety-kortex-take-care-of-my-bones-boxcutter-collective/"
-}
-],
 "venue": "King Killer"
 },
 {
@@ -132253,11 +132241,11 @@
 "state": "NY",
 "hidden": false,
 "private": false,
-"address": "69 2nd Avenue, Brooklyn, NY",
+"address": null,
 "aliases": [],
-"lat": 40.673134005557,
-"lng": -73.992851190661,
-"precision": "address"
+"lat": 40.6526006,
+"lng": -73.9497211,
+"precision": "city"
 },
 {
 "key": "NY|nyc|kingsland",
