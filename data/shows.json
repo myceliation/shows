@@ -1,22 +1,22 @@
 {
-"generated": "2026-12-20T10:14-05:00",
-"scraped": "2026-12-20",
+"generated": "2026-12-21T13:54-05:00",
+"scraped": "2026-12-21",
 "sources": [
 {
 "id": "coolshows",
 "name": "coolshows.life",
 "home": "https://coolshows.life/",
 "ok": true,
-"checked": "2026-12-20T10:14-05:00",
+"checked": "2026-12-21T13:54-05:00",
 "count": 3616,
-"upcoming": 24
+"upcoming": 22
 },
 {
 "id": "abcnorio",
 "name": "ABC No Rio",
 "home": "https://www.abcnorio.org/events/",
 "ok": true,
-"checked": "2026-12-20T10:14-05:00",
+"checked": "2026-12-21T13:54-05:00",
 "count": 2,
 "upcoming": 2
 },
@@ -25,7 +25,7 @@
 "name": "The Broadway",
 "home": "https://www.thebroadway.nyc/",
 "ok": true,
-"checked": "2026-12-20T10:14-05:00",
+"checked": "2026-12-21T13:54-05:00",
 "count": 38,
 "upcoming": 8
 },
@@ -34,7 +34,7 @@
 "name": "Mama Tried",
 "home": "https://mamatriedbk.com/",
 "ok": true,
-"checked": "2026-12-20T10:14-05:00",
+"checked": "2026-12-21T13:54-05:00",
 "count": 32,
 "upcoming": 2
 },
@@ -43,16 +43,16 @@
 "name": "Property Is Theft",
 "home": "https://www.propertyistheft.org/",
 "ok": true,
-"checked": "2026-12-20T10:14-05:00",
-"count": 34,
-"upcoming": 4
+"checked": "2026-12-21T13:54-05:00",
+"count": 32,
+"upcoming": 2
 },
 {
 "id": "khyber-pass",
 "name": "Khyber Pass",
 "home": "https://www.khyberpasspub.com/",
 "ok": true,
-"checked": "2026-12-20T10:14-05:00",
+"checked": "2026-12-21T13:54-05:00",
 "count": 31,
 "upcoming": 1
 },
@@ -61,7 +61,7 @@
 "name": "Prototype 237",
 "home": "https://www.prototype237.com/",
 "ok": true,
-"checked": "2026-12-20T10:14-05:00",
+"checked": "2026-12-21T13:54-05:00",
 "count": 17,
 "upcoming": 0
 }
@@ -117621,12 +117621,6 @@
 "link": "",
 "url": "https://coolshows.life/",
 "vkey": "NY|nyc|property is theft pit",
-"also": [
-{
-"src": "pit",
-"url": "https://www.propertyistheft.org/events/p6tx8ezfdyjwt9nzgjrxss6lblxv8j"
-}
-],
 "venue": "Property Is Theft (P.I.T.)"
 },
 {
@@ -118048,12 +118042,6 @@
 "link": "",
 "url": "https://coolshows.life/",
 "vkey": "NY|nyc|broadway",
-"also": [
-{
-"src": "the-broadway",
-"url": "https://www.thebroadway.nyc/showcalendar/the-goons-w-chumhuffer-the-juans-the-apathetix-promise"
-}
-],
 "venue": "The Broadway"
 },
 {
@@ -126231,6 +126219,39 @@
 "url": "https://coolshows.life/",
 "vkey": "NJ|clifton|dingbatz",
 "venue": "Dingbatz"
+},
+{
+"id": "v3fbacd7900",
+"src": "the-broadway",
+"date": "2027-01-09",
+"start": 1170,
+"title": "I May Never Return, Something Bitter, Allapartus + Fear Not Ourselves Alone",
+"bands": [
+"I May Never Return",
+"Something Bitter",
+"Allapartus",
+"Fear Not Ourselves Alone"
+],
+"venueRaw": "The Broadway",
+"city": "Brooklyn",
+"state": "NY",
+"address": null,
+"loc": null,
+"locNote": null,
+"time": "",
+"door": "",
+"price": null,
+"priceKind": "unknown",
+"notaflof": false,
+"age": "unknown",
+"notes": "",
+"status": null,
+"kind": "show",
+"flier": "https://images.squarespace-cdn.com/content/v1/62bb73eaae40d4671600d300/1797650798444-BXH8A5Z34GC9MPEMRZ9W/IMG_1647+%281%29.PNG",
+"link": "",
+"url": "https://www.thebroadway.nyc/showcalendar/i-may-never-return-something-bitter-allapartus-fear-not-ourselves-alone",
+"vkey": "NY|nyc|broadway",
+"venue": "The Broadway"
 },
 {
 "id": "s1c5af082ff",
