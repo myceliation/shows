@@ -1,13 +1,13 @@
 {
-"generated": "2026-12-23T11:35-05:00",
-"scraped": "2026-12-23",
+"generated": "2026-12-24T11:28-05:00",
+"scraped": "2026-12-24",
 "sources": [
 {
 "id": "coolshows",
 "name": "coolshows.life",
 "home": "https://coolshows.life/",
 "ok": true,
-"checked": "2026-12-23T11:35-05:00",
+"checked": "2026-12-24T11:28-05:00",
 "count": 3626,
 "upcoming": 31
 },
@@ -16,7 +16,7 @@
 "name": "ABC No Rio",
 "home": "https://www.abcnorio.org/events/",
 "ok": true,
-"checked": "2026-12-23T11:35-05:00",
+"checked": "2026-12-24T11:28-05:00",
 "count": 2,
 "upcoming": 2
 },
@@ -25,16 +25,16 @@
 "name": "The Broadway",
 "home": "https://www.thebroadway.nyc/",
 "ok": true,
-"checked": "2026-12-23T11:35-05:00",
-"count": 38,
-"upcoming": 8
+"checked": "2026-12-24T11:28-05:00",
+"count": 39,
+"upcoming": 9
 },
 {
 "id": "mama-tried",
 "name": "Mama Tried",
 "home": "https://mamatriedbk.com/",
 "ok": true,
-"checked": "2026-12-23T11:35-05:00",
+"checked": "2026-12-24T11:28-05:00",
 "count": 32,
 "upcoming": 2
 },
@@ -43,25 +43,25 @@
 "name": "Property Is Theft",
 "home": "https://www.propertyistheft.org/",
 "ok": true,
-"checked": "2026-12-23T11:35-05:00",
-"count": 32,
-"upcoming": 2
+"checked": "2026-12-24T11:28-05:00",
+"count": 31,
+"upcoming": 1
 },
 {
 "id": "khyber-pass",
 "name": "Khyber Pass",
 "home": "https://www.khyberpasspub.com/",
 "ok": true,
-"checked": "2026-12-23T11:35-05:00",
-"count": 31,
-"upcoming": 1
+"checked": "2026-12-24T11:28-05:00",
+"count": 35,
+"upcoming": 5
 },
 {
 "id": "prototype-237",
 "name": "Prototype 237",
 "home": "https://www.prototype237.com/",
 "ok": true,
-"checked": "2026-12-23T11:35-05:00",
+"checked": "2026-12-24T11:28-05:00",
 "count": 17,
 "upcoming": 0
 }
@@ -126123,6 +126123,36 @@
 "venue": "Hart Bar"
 },
 {
+"id": "vaef293f26a",
+"src": "khyber-pass",
+"date": "2027-01-02",
+"start": 1200,
+"title": "PHILLY SOUL CLUB",
+"bands": [
+"PHILLY SOUL CLUB"
+],
+"venueRaw": "Khyber Pass",
+"city": "Philadelphia",
+"state": "PA",
+"address": "54 South 2nd Street Philadelphia, PA, 19106",
+"loc": null,
+"locNote": null,
+"time": "",
+"door": "",
+"price": null,
+"priceKind": "unknown",
+"notaflof": false,
+"age": "unknown",
+"notes": "",
+"status": null,
+"kind": "other",
+"flier": "",
+"link": "",
+"url": "https://www.khyberpasspub.com/events/b4xmx7kt6rhrj6jskx47bpfhnhyr7z",
+"vkey": "PA|philadelphia|khyber pass",
+"venue": "Khyber Pass"
+},
+{
 "id": "s25c195380f",
 "src": "coolshows",
 "date": "2027-01-03",
@@ -126662,14 +126692,14 @@
 "src": "abcnorio",
 "date": "2027-01-15",
 "start": 1080,
-"title": "Save the Date – Sonic Dissent Book Launch!",
+"title": "Sonic Dissent – ABC No Rio Punk Matinees Book Launch!",
 "bands": [
-"Save the Date – Sonic Dissent Book Launch!"
+"Sonic Dissent – ABC No Rio Punk Matinees Book Launch!"
 ],
-"venueRaw": "The Clemente",
+"venueRaw": "C-Squat",
 "city": "New York City",
 "state": "NY",
-"address": "107 Suffolk Street, New York City, NY",
+"address": "155 Avenue C, New York City, NY",
 "loc": null,
 "locNote": null,
 "time": "",
@@ -126678,14 +126708,14 @@
 "priceKind": "unknown",
 "notaflof": false,
 "age": "unknown",
-"notes": "Freddy Alva's book about ABC No Rio's Punk & Hardcore matinees is releasing soon. This is the date for the much anticipated launch. More to come. Save the date. Pre-order your copy here.",
+"notes": "After years in the making, Freddy Alva's book chronicling the history of the ABC No Rio Punk Matinees is finally here! Mark your calendars! The book release will be at C-Squat on Friday, January 15th. There will be revelry, reminiscing, DJ Nacht Nurse spinning records aaaand…",
 "status": null,
 "kind": "other",
 "flier": "https://i0.wp.com/www.abcnorio.org/wp-content/uploads/2026/12/Screenshot-2026-12-02-at-9.53.11-AM.png?fit=1414%2C1596&ssl=1",
 "link": "",
 "url": "https://www.abcnorio.org/events/save-the-date-sonic-dissent-book-launch/",
-"vkey": "NY|nyc|clemente",
-"venue": "The Clemente"
+"vkey": "NY|nyc|c squat",
+"venue": "C-Squat"
 },
 {
 "id": "s52dc5a95e3",
@@ -126756,6 +126786,36 @@
 "venue": "Wild Air Beerworks"
 },
 {
+"id": "v5a1d646d10",
+"src": "khyber-pass",
+"date": "2027-01-16",
+"start": 1080,
+"title": "RIOT NERD PRESENTS MILLENIAL MATINEE PARTY: BRITNEY EDITION",
+"bands": [
+"RIOT NERD PRESENTS MILLENIAL MATINEE PARTY: BRITNEY EDITION"
+],
+"venueRaw": "Khyber Pass",
+"city": "Philadelphia",
+"state": "PA",
+"address": "54 South 2nd Street Philadelphia, PA, 19106",
+"loc": null,
+"locNote": null,
+"time": "",
+"door": "",
+"price": null,
+"priceKind": "unknown",
+"notaflof": false,
+"age": "unknown",
+"notes": "",
+"status": null,
+"kind": "show",
+"flier": "https://images.squarespace-cdn.com/content/v1/6370248d307a85180df58cc2/1798091627817-YUVO8DY575EFWLBX1XFS/Screenshot+2026-12-24+005120.png",
+"link": "",
+"url": "https://www.khyberpasspub.com/events/riot-nerd-presents-millenial-matinee-party-britney-edition",
+"vkey": "PA|philadelphia|khyber pass",
+"venue": "Khyber Pass"
+},
+{
 "id": "sb68e9c8d9a",
 "src": "coolshows",
 "date": "2027-01-16",
@@ -126788,6 +126848,68 @@
 "url": "https://coolshows.life/",
 "vkey": "NY|nyc|tv eye",
 "venue": "TV Eye"
+},
+{
+"id": "vf9663e9c0d",
+"src": "the-broadway",
+"date": "2027-01-16",
+"start": 1170,
+"title": "Pleasure Death, Unsee + This Holy Rodeo",
+"bands": [
+"Pleasure Death",
+"Unsee",
+"This Holy Rodeo"
+],
+"venueRaw": "The Broadway",
+"city": "Brooklyn",
+"state": "NY",
+"address": null,
+"loc": null,
+"locNote": null,
+"time": "",
+"door": "",
+"price": null,
+"priceKind": "unknown",
+"notaflof": false,
+"age": "unknown",
+"notes": "",
+"status": null,
+"kind": "show",
+"flier": "https://images.squarespace-cdn.com/content/v1/62bb73eaae40d4671600d300/1798045711711-LDVRQXKVL8106I7IOOC4/BAE-PunkShow-Flier.jpg",
+"link": "",
+"url": "https://www.thebroadway.nyc/showcalendar/pleasure-death-unsee-this-holy-rodeo",
+"vkey": "NY|nyc|broadway",
+"venue": "The Broadway"
+},
+{
+"id": "v8a171065b8",
+"src": "khyber-pass",
+"date": "2027-01-16",
+"start": 1320,
+"title": "RIOT NERD PRESENTS 365: A PARTY FOR PARTY GIRLS & CLUB KIDS",
+"bands": [
+"RIOT NERD PRESENTS 365: A PARTY FOR PARTY GIRLS & CLUB KIDS"
+],
+"venueRaw": "Khyber Pass",
+"city": "Philadelphia",
+"state": "PA",
+"address": "54 South 2nd Street Philadelphia, PA, 19106",
+"loc": null,
+"locNote": null,
+"time": "",
+"door": "",
+"price": null,
+"priceKind": "unknown",
+"notaflof": false,
+"age": "unknown",
+"notes": "",
+"status": null,
+"kind": "show",
+"flier": "https://images.squarespace-cdn.com/content/v1/6370248d307a85180df58cc2/1798091857463-KB0FF0SF2UMH9DJ9FD9F/Screenshot+2026-12-24+004940.png",
+"link": "",
+"url": "https://www.khyberpasspub.com/events/riot-nerd-presents-365-a-party-for-party-girls-club-kids",
+"vkey": "PA|philadelphia|khyber pass",
+"venue": "Khyber Pass"
 },
 {
 "id": "vc314addebd",
@@ -127147,6 +127269,36 @@
 "url": "https://www.thebroadway.nyc/showcalendar/dosser-love-cry-pleasure-dome-new-vision",
 "vkey": "NY|nyc|broadway",
 "venue": "The Broadway"
+},
+{
+"id": "v97eb883e1f",
+"src": "khyber-pass",
+"date": "2027-02-27",
+"start": 1320,
+"title": "RIOT NERD PRESENTS CRYBABY: A SAD GIRLS DANCE PARTY",
+"bands": [
+"RIOT NERD PRESENTS CRYBABY: A SAD GIRLS DANCE PARTY"
+],
+"venueRaw": "Khyber Pass",
+"city": "Philadelphia",
+"state": "PA",
+"address": "54 South 2nd Street Philadelphia, PA, 19106",
+"loc": null,
+"locNote": null,
+"time": "",
+"door": "",
+"price": null,
+"priceKind": "unknown",
+"notaflof": false,
+"age": "unknown",
+"notes": "",
+"status": null,
+"kind": "show",
+"flier": "https://images.squarespace-cdn.com/content/v1/6370248d307a85180df58cc2/1798092055373-D48DLI8MSAWKPRBIEZL3/Screenshot+2026-12-24+005030.png",
+"link": "",
+"url": "https://www.khyberpasspub.com/events/riot-nerd-presents-crybaby-a-sad-girls-dance-party",
+"vkey": "PA|philadelphia|khyber pass",
+"venue": "Khyber Pass"
 },
 {
 "id": "vb82fd0dbda",
@@ -132031,6 +132183,19 @@
 "precision": "city"
 },
 {
+"key": "NY|nyc|c squat",
+"name": "C-Squat",
+"city": "New York City",
+"state": "NY",
+"hidden": false,
+"private": false,
+"address": "155 Avenue C, New York City, NY",
+"aliases": [],
+"lat": 40.725671982036,
+"lng": -73.977775846369,
+"precision": "address"
+},
+{
 "key": "NY|nyc|caffeine underground",
 "name": "Caffeine Underground",
 "city": "Brooklyn",
@@ -132057,19 +132222,6 @@
 "lat": 40.702567,
 "lng": -73.9011814,
 "precision": "venue"
-},
-{
-"key": "NY|nyc|clemente",
-"name": "The Clemente",
-"city": "New York City",
-"state": "NY",
-"hidden": false,
-"private": false,
-"address": "107 Suffolk Street, New York City, NY",
-"aliases": [],
-"lat": 40.719229265611,
-"lng": -73.986046330007,
-"precision": "address"
 },
 {
 "key": "NY|nyc|cobra club",
