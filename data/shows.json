@@ -1,13 +1,13 @@
 {
-"generated": "2026-12-28T14:59-05:00",
-"scraped": "2026-12-28",
+"generated": "2026-12-29T12:13-05:00",
+"scraped": "2026-12-29",
 "sources": [
 {
 "id": "coolshows",
 "name": "coolshows.life",
 "home": "https://coolshows.life/",
 "ok": true,
-"checked": "2026-12-28T14:59-05:00",
+"checked": "2026-12-29T12:13-05:00",
 "count": 3644,
 "upcoming": 47
 },
@@ -16,7 +16,7 @@
 "name": "ABC No Rio",
 "home": "https://www.abcnorio.org/events/",
 "ok": true,
-"checked": "2026-12-28T14:59-05:00",
+"checked": "2026-12-29T12:13-05:00",
 "count": 2,
 "upcoming": 2
 },
@@ -25,16 +25,16 @@
 "name": "The Broadway",
 "home": "https://www.thebroadway.nyc/",
 "ok": true,
-"checked": "2026-12-28T14:59-05:00",
-"count": 42,
-"upcoming": 12
+"checked": "2026-12-29T12:13-05:00",
+"count": 43,
+"upcoming": 13
 },
 {
 "id": "mama-tried",
 "name": "Mama Tried",
 "home": "https://mamatriedbk.com/",
 "ok": true,
-"checked": "2026-12-28T14:59-05:00",
+"checked": "2026-12-29T12:13-05:00",
 "count": 94,
 "upcoming": 64
 },
@@ -43,7 +43,7 @@
 "name": "Property Is Theft",
 "home": "https://www.propertyistheft.org/",
 "ok": true,
-"checked": "2026-12-28T14:59-05:00",
+"checked": "2026-12-29T12:13-05:00",
 "count": 45,
 "upcoming": 15
 },
@@ -52,7 +52,7 @@
 "name": "Khyber Pass",
 "home": "https://www.khyberpasspub.com/",
 "ok": true,
-"checked": "2026-12-28T14:59-05:00",
+"checked": "2026-12-29T12:13-05:00",
 "count": 35,
 "upcoming": 5
 },
@@ -61,7 +61,7 @@
 "name": "Prototype 237",
 "home": "https://www.prototype237.com/",
 "ok": true,
-"checked": "2026-12-28T14:59-05:00",
+"checked": "2026-12-29T12:13-05:00",
 "count": 17,
 "upcoming": 0
 }
@@ -125934,15 +125934,18 @@
 "venue": "Icebox"
 },
 {
-"id": "vbcd5bacb99",
-"src": "pit",
-"date": "2026-12-30",
-"start": 1080,
-"title": "P.I.T. Care Collective Open Workshop and Meeting",
+"id": "v1ca291d7dc",
+"src": "the-broadway",
+"date": "2026-12-29",
+"start": 1200,
+"title": "Bookie, Different Plants, Buyer is God, Slam Your Doors in Golden Silence",
 "bands": [
-"P.I.T. Care Collective Open Workshop and Meeting"
+"Bookie",
+"Different Plants",
+"Buyer is God",
+"Slam Your Doors in Golden Silence"
 ],
-"venueRaw": "Property Is Theft (P.I.T.)",
+"venueRaw": "The Broadway",
 "city": "Brooklyn",
 "state": "NY",
 "address": null,
@@ -125956,12 +125959,12 @@
 "age": "unknown",
 "notes": "",
 "status": null,
-"kind": "other",
-"flier": "",
+"kind": "show",
+"flier": "https://images.squarespace-cdn.com/content/v1/62bb73eaae40d4671600d300/1798157649636-5XC8PMKMWJ19SF7RQ5U3/210bookieflyer.jpeg",
 "link": "",
-"url": "https://www.propertyistheft.org/events/c2rwx99tn1gerbtoaajuvtd5nscqdd-jsy5d-fjwdp-2gts5-dz8ma",
-"vkey": "NY|nyc|property is theft pit",
-"venue": "Property Is Theft (P.I.T.)"
+"url": "https://www.thebroadway.nyc/showcalendar/bookie-different-plants-buyer-is-god-slam-your-doors-in-golden-silence",
+"vkey": "NY|nyc|broadway",
+"venue": "The Broadway"
 },
 {
 "id": "sbb16ec1aa7",
@@ -126579,6 +126582,36 @@
 "url": "https://coolshows.life/",
 "vkey": "NY|nyc|bowery ballroom",
 "venue": "Bowery Ballroom"
+},
+{
+"id": "vb75b365e90",
+"src": "pit",
+"date": "2027-01-08",
+"start": 60,
+"title": "Benefit Show For Squatted Prosfygika -- More info TBA",
+"bands": [
+"Benefit Show For Squatted Prosfygika -- More info TBA"
+],
+"venueRaw": "Property Is Theft (P.I.T.)",
+"city": "Brooklyn",
+"state": "NY",
+"address": null,
+"loc": null,
+"locNote": null,
+"time": "",
+"door": "",
+"price": null,
+"priceKind": "unknown",
+"notaflof": false,
+"age": "unknown",
+"notes": "",
+"status": null,
+"kind": "show",
+"flier": "",
+"link": "",
+"url": "https://www.propertyistheft.org/events/benefit-show-for-squatted-prosfygika-more-info-tba",
+"vkey": "NY|nyc|property is theft pit",
+"venue": "Property Is Theft (P.I.T.)"
 },
 {
 "id": "s2a9f6f0320",
