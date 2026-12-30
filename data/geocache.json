@@ -18097,5 +18097,96 @@
 "The Sweet Spot",
 "South Amherst Highway"
 ]
+],
+"nom5:Blackwood, New Jersey": [
+[
+39.799232,
+-75.0641699,
+"Blackwood",
+"Blackwood, Gloucester Township, Camden County, New Jersey, United States"
+]
+],
+"nom5:Wind Gap, Pennsylvania": [
+[
+40.8481509,
+-75.2915694,
+"Wind Gap",
+"Wind Gap, Northampton County, Pennsylvania, United States"
+]
+],
+"nom5:Ulana's, Philadelphia, Pennsylvania": [],
+"pho:Ulana's Philadelphia": [
+[
+39.9527237,
+-75.1635262,
+"Philadelphia",
+""
+],
+[
+40.0114538,
+-75.1326504,
+"Philadelphia",
+""
+],
+[
+39.942768,
+-75.159409,
+"Philadelphia's Magic Gardens",
+"South Street"
+],
+[
+39.9255456,
+-75.1694641,
+"South Philadelphia",
+""
+],
+[
+39.9057576,
+-75.1688026,
+"South Philadelphia Sports Complex",
+"Zinkoff Boulevard"
+]
+],
+"nom5:Deadbeat, Blackwood, New Jersey": [],
+"pho:Deadbeat Blackwood": [],
+"nom5:47 S Broadway, Wind Gap, Pennsylvania": [
+[
+40.8594052,
+-75.291782,
+"Broadway (Old Route 115)",
+"Broadway (Old Route 115), Alpha, Wind Gap, Northampton County, Pennsylvania, 18072, United States"
+],
+[
+40.8355071,
+-75.296884,
+"Broadway",
+"Broadway, Wind Gap, Northampton County, Pennsylvania, 18091, United States"
+],
+[
+40.8388419,
+-75.2963907,
+"Broadway (Old Route 115)",
+"Broadway (Old Route 115), Wind Gap, Northampton County, Pennsylvania, 18091, United States"
+],
+[
+40.8612979,
+-75.2943452,
+"Broadway (Old Route 115)",
+"Broadway (Old Route 115), Plainfield Township, Northampton County, Pennsylvania, 18072, United States"
+],
+[
+40.8353133,
+-75.2969295,
+"Broadway",
+"Broadway, Plainfield Township, Northampton County, Pennsylvania, 18091, United States"
+]
+],
+"pho:47 S Broadway Wind Gap": [
+[
+40.8471808,
+-75.291828,
+"Gap Theatre",
+"Broadway (Old Route 115)"
+]
 ]
 }
