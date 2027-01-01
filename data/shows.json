@@ -1,22 +1,22 @@
 {
-"generated": "2026-12-31T12:09-05:00",
-"scraped": "2026-12-31",
+"generated": "2027-01-01T12:21-05:00",
+"scraped": "2027-01-01",
 "sources": [
 {
 "id": "coolshows",
 "name": "coolshows.life",
 "home": "https://coolshows.life/",
 "ok": true,
-"checked": "2026-12-31T12:09-05:00",
-"count": 3680,
-"upcoming": 53
+"checked": "2027-01-01T12:21-05:00",
+"count": 3681,
+"upcoming": 50
 },
 {
 "id": "abcnorio",
 "name": "ABC No Rio",
 "home": "https://www.abcnorio.org/events/",
 "ok": true,
-"checked": "2026-12-31T12:09-05:00",
+"checked": "2027-01-01T12:21-05:00",
 "count": 2,
 "upcoming": 2
 },
@@ -25,16 +25,16 @@
 "name": "The Broadway",
 "home": "https://www.thebroadway.nyc/",
 "ok": true,
-"checked": "2026-12-31T12:09-05:00",
+"checked": "2027-01-01T12:21-05:00",
 "count": 43,
-"upcoming": 13
+"upcoming": 12
 },
 {
 "id": "mama-tried",
 "name": "Mama Tried",
 "home": "https://mamatriedbk.com/",
 "ok": true,
-"checked": "2026-12-31T12:09-05:00",
+"checked": "2027-01-01T12:21-05:00",
 "count": 94,
 "upcoming": 64
 },
@@ -43,7 +43,7 @@
 "name": "Property Is Theft",
 "home": "https://www.propertyistheft.org/",
 "ok": true,
-"checked": "2026-12-31T12:09-05:00",
+"checked": "2027-01-01T12:21-05:00",
 "count": 45,
 "upcoming": 15
 },
@@ -52,16 +52,16 @@
 "name": "Khyber Pass",
 "home": "https://www.khyberpasspub.com/",
 "ok": true,
-"checked": "2026-12-31T12:09-05:00",
-"count": 35,
-"upcoming": 5
+"checked": "2027-01-01T12:21-05:00",
+"count": 34,
+"upcoming": 4
 },
 {
 "id": "prototype-237",
 "name": "Prototype 237",
 "home": "https://www.prototype237.com/",
 "ok": true,
-"checked": "2026-12-31T12:09-05:00",
+"checked": "2027-01-01T12:21-05:00",
 "count": 17,
 "upcoming": 0
 }
@@ -126129,6 +126129,39 @@
 "url": "https://coolshows.life/",
 "vkey": "NJ|south amboy|244 spot",
 "venue": "244 Spot"
+},
+{
+"id": "sf62b65e548",
+"src": "coolshows",
+"date": "2026-12-31",
+"start": 1260,
+"title": null,
+"bands": [
+"3 Dollars",
+"Royal Blush",
+"Beauty",
+"Records by Todd-O-Phonic Todd"
+],
+"venueRaw": "Pet Shop",
+"city": "Jersey City",
+"state": "NJ",
+"address": null,
+"loc": null,
+"locNote": null,
+"time": "9:00 PM",
+"door": "free",
+"price": 0,
+"priceKind": "free",
+"notaflof": false,
+"age": "unknown",
+"notes": "",
+"status": null,
+"kind": "show",
+"flier": "https://i.imgur.com/xkI6UJ1.jpeg",
+"link": "",
+"url": "https://coolshows.life/",
+"vkey": "NJ|jersey city|pet shop",
+"venue": "Pet Shop"
 },
 {
 "id": "vbdc65d678d",
